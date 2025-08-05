@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Negotiation Phrases</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #000;
+            color: #fff;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .title {
+            color: #00b4c8;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .divider {
+            height: 4px;
+            width: 100px;
+            background: linear-gradient(to right, #00b4c8, #00d4ff);
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+        
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 1200px;
+            margin-top: 20px;
+            width: 100%;
+        }
+        
+        .card {
+            background-color: #111;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,180,200,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #00b4c8;
+            position: relative;
+            min-height: 200px;
+            width: 80%;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,180,200,0.4);
+        }
+        
+        .card-front, .card-back {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 25px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .card-back {
+            display: none;
+        }
+        
+        .card:hover .card-front {
+            display: none;
+        }
+        
+        .card:hover .card-back {
+            display: flex;
+        }
+        
+        .card-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #00d4ff;
+            text-align: center;
+            width: 100%;
+        }
+        
+        .card-content {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            width: 100%;
+        }
+        
+        .card-content ul {
+            padding-left: 20px;
+        }
+        
+        .card-content li {
+            margin-bottom: 12px;
+            position: relative;
+        }
+        
+        .card-content li:before {
+            content: "•";
+            color: #00d4ff;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        .negotiating {
+            color: #ff6b6b;
+            text-decoration: underline;
+        }
+        
+        .compromising {
+            color: #4ecdc4;
+        }
+        
+        .price-discussion {
+            color: #feca57;
+        }
+        
+        .price-war {
+            color: #ff9ff3;
+        }
+        
+        @media (max-width: 800px) {
+            .card-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .card {
+                min-width: 300px;
+            }
+            
+            .title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1 class="title">Business Negotiation Phrases</h1>
+        <div class="divider"></div>
+    </div>
+    
+    <div class="card-container">
+        <!-- Negotiating Card -->
+        <div class="card">
+            <div class="card-front">
+                <div class="card-title">Negotiating</div>
+            </div>
+            <div class="card-back">
+                <div class="card-content">
+                    <ul>
+                        <li>I will need to <span class="negotiating">take more time</span> to consider your offer.</li>
+                        <li>I can <span class="negotiating">accept your terms</span> on these conditions...</li>
+                        <li>I see your point, but I think we are better off by...</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Compromising Card -->
+        <div class="card">
+            <div class="card-front">
+                <div class="card-title">Compromising</div>
+            </div>
+            <div class="card-back">
+                <div class="card-content">
+                    <ul>
+                        <li><span class="compromising">I understand, and I am willing to compromise</span> on these points.</li>
+                        <li><span class="compromising">What do you think</span> if we were to do this instead?</li>
+                        <li><span class="compromising">This is what I am willing to offer</span> in order to move this deal forward.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Price Discussion Card -->
+        <div class="card">
+            <div class="card-front">
+                <div class="card-title">Price Discussion</div>
+            </div>
+            <div class="card-back">
+                <div class="card-content">
+                    <ul>
+                        <li><span class="price-discussion">What kind of price are you willing to pay?</span></li>
+                        <li><span class="price-discussion">I don't think we can go that low.</span></li>
+                        <li><span class="price-discussion">If you buy more stock, I can offer you a bigger discount.</span></li>
+                        <li><span class="price-discussion">I'll meet you halfway.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Price War Card -->
+        <div class="card">
+            <div class="card-front">
+                <div class="card-title">Price War</div>
+            </div>
+            <div class="card-back">
+                <div class="card-content">
+                    <ul>
+                        <li><span class="price-war">We've got to compete on price.</span></li>
+                        <li><span class="price-war">We need to price the rivals out of the market.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Negotiation Strategies Card -->
+        <div class="card">
+            <div class="card-front">
+                <div class="card-title">Negotiation Strategies</div>
+            </div>
+            <div class="card-back">
+                <div class="card-content">
+                    <ul>
+                        <li>Start with your ideal terms but leave room for negotiation</li>
+                        <li>Focus on mutual benefits rather than just your own interests</li>
+                        <li>Use silence as a powerful negotiation tool</li>
+                        <li>Be prepared to walk away if terms are unacceptable</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Effective Compromise Card -->
+        <div class="card">
+            <div class="card-front">
+                <div class="card-title">Effective Compromise</div>
+            </div>
+            <div class="card-back">
+                <div class="card-content">
+                    <ul>
+                        <li>Identify which terms are non-negotiable for you</li>
+                        <li>Understand the other party's must-haves</li>
+                        <li>Look for creative solutions that satisfy both parties</li>
+                        <li>Maintain a positive relationship throughout the process</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
